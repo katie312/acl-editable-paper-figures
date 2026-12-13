@@ -1,0 +1,4 @@
+interface:
+  display_name: "ACL 可编辑论文配图"
+  short_description: "绘制紧凑的图像问答、评测流程、模型架构和分布图，输出可编辑 PPT 与矢量 PDF"
+  default_prompt: "使用 $acl-editable-paper-figures，按内置脱敏图例的视觉风格，根据我提供的材料制作一张适配双栏论文的可编辑插图。"
